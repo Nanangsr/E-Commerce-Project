@@ -22,5 +22,13 @@ Proyek ini adalah sebuah dashboard interaktif yang memberikan gambaran tentang a
 
 link dashboard :  https://e-commerce-project-ng.streamlit.app/
    
+## Catatan
+- Proyek belajar dari kelas Dicoding "Belajar Analisis Data dengan Python".
+- Contoh temuan: berdasarkan jumlah transaksi, kategori `cama_mesa_banho` (perlengkapan kasur, meja, dan kamar mandi) paling laris dengan lebih dari 10.000 transaksi; skor ulasan rendah cenderung terjadi pada pengiriman yang lebih lama.
+- Dashboard di Streamlit Community Cloud bisa "tidur" bila lama tidak dibuka; klik tombol untuk membangunkannya.
+
+## Data
+Brazilian E-Commerce Public Dataset by Olist (Kaggle), 99.441 pesanan 2016–2018. Lihat lisensi di halaman dataset Kaggle.
+
 ## Penulis:
 NANANGSR
